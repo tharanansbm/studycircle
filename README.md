@@ -1,30 +1,29 @@
-# NSBM StudyCircle
-* Student Community for Notes and Study Sharing
-* Module: Web and Mobile Application Development
-* Batch 26.1 IFSL
+# StudyCircle UI v2 (matches the team design)
 
-## Tech Stack
-* HTML
-* CSS
-* JavaScript
-* Bootstrap
-* PHP
-* MySQL
+Copy the folders into C:\xampp\htdocs\studycircle (same paths, replace when asked).
+Then DELETE the old files that are no longer used: assets/css/auth.css, assets/img/mesh-bg.svg.
 
-## How to run locally
-1. Install XAMPP and start Apache and MySQL
-2. Clone this repo into C:\xampp\htdocs\
-3. In phpMyAdmin, import database/studycircle.sql
-4. Copy config/db.example.php to config/db.php
-5. Open http://localhost/studycircle
+## How members build a page
+Student pages:
+    <?php
+    require_once '../config/db.php';
+    require_once '../includes/auth_check.php';
+    requireLogin();
+    $pageTitle = 'Study Materials'; $activePage = 'notes';
+    // ... PHP logic (queries, forms) ...
+    include '../includes/header.php';
+    ?>
+    <div class="page-head"><div><h1>Title</h1><p>Subtitle</p></div></div>
+    ... content ...
+    <?php include '../includes/footer.php'; ?>
 
-## Team
- No|Student ID|      Member       |    Role     |       Module         |
- --|----------|-------------------|-------------|----------------------|
- 1.|  42163   | D.T.N Mathasinghe | Developer   | Auth and Users       |
- 2.|          |      (Name)       | Team Leader | Notes                |
- 3.|          |      (Name)       | Developer   | Notes                |
- 4.|          |      (Name)       | Developer   | Forum                |
- 5.|          |      (Name)       | Developer   | Ratings and Comments |
- 6.|          |      (Name)       | Developer   | Admin and Reports    |
- 7.|          |      (Name)       | Developer   | UI/UX and Hosting    |
+Admin pages: same, but
+    require_once '../config/db.php';  $pageTitle = '...'; $activePage = 'users';
+    include '../includes/admin_header.php';  ...  include '../includes/admin_footer.php';
+
+$activePage keys. Student: dashboard, notes, forum, groups, sessions, uploads, profile.
+Admin: dashboard, users, materials, subjects, categories, forum, reviews, groups, reports.
+
+Open /student/ui-kit.php to copy ready-made cards, filters, forum items, group and session cards.
+Helpers in includes/config.php: e(), initials(), fileIcon(), timeAgo(), dbValue(), dbRows().
+Always print user data with e(). Delete buttons: POST form with data-confirm="Delete this?".

@@ -4,12 +4,21 @@ require_once __DIR__ . '/includes/icons.php';
 $in = (bool) current_user_id();
 $dash = ($_SESSION['role'] ?? '') === 'admin' ? '/admin/index.php' : '/student/dashboard.php';
 ?>
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+
+  <head><meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>NSBM StudyCircle</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/site.css"></head>
+<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/site.css">
+
+</head>
+
 <body>
 <header class="top">
   <a class="logo" href="<?= BASE_URL ?>/index.php"><img src="<?= BASE_URL ?>/assets/img/logo.png" alt="NSBM StudyCircle"></a>
@@ -19,6 +28,7 @@ $dash = ($_SESSION['role'] ?? '') === 'admin' ? '/admin/index.php' : '/student/d
     <a href="#features"><?= icon('spark') ?> Features</a>
     <a href="#contact"><?= icon('mail') ?> Contact</a>
   </nav>
+
   <div class="acts">
     <?php if ($in): ?>
       <a class="pill fill" href="<?= BASE_URL . $dash ?>"><?= icon('user') ?> Dashboard</a>
@@ -27,13 +37,14 @@ $dash = ($_SESSION['role'] ?? '') === 'admin' ? '/admin/index.php' : '/student/d
       <a class="pill fill" href="<?= BASE_URL ?>/auth/register.php"><?= icon('userplus') ?> Register</a>
     <?php endif; ?>
   </div>
+
 </header>
 
 <section class="hero" id="top">
   <div class="hero-text">
     <span class="badge"><?= icon('cap') ?> NSBM Student Portal</span>
     <h1>Welcome to<br>NSBM <span>StudyCircle</span></h1>
-    <div class="script">Learn &bull; Grow &bull; Lead</div>
+    <div class="script">Learn  Grow Lead</div>
     <p class="lead">Your learning journey, our priority. Connect, learn and grow together with NSBM StudyCircle.</p>
     <div class="btns">
       <a class="pill fill" href="<?= BASE_URL ?>/auth/register.php"><?= icon('rocket') ?> Get Started <?= icon('arrow') ?></a>

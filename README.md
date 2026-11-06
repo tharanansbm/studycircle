@@ -1,4 +1,3 @@
-
 # NSBM StudyCircle
 * Student Community for Notes and Study Sharing
 * Module: Web and Mobile Application Development

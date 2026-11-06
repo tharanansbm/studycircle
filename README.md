@@ -20,8 +20,8 @@
 5. Open http://localhost/studycircle
 
 ## Team
-   |Student ID|      Member       |    Role     |       Module         |
-   |----------|-------------------|-------------|----------------------|
+ No|Student ID|      Member       |    Role     |       Module         |
+ --|----------|-------------------|-------------|----------------------|
  1.|  42163   | D.T.N Mathasinghe | Developer   | Auth and Users       |
  2.|          |      (Name)       | Team Leader | Notes                |
  3.|          |      (Name)       | Developer   | Notes                |

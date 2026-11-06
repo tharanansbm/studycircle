@@ -11,12 +11,18 @@
 * PHP
 * MySQL
 
-## How to run locally
-1. Install XAMPP and start Apache and MySQL
-2. Clone this repo into C:\xampp\htdocs\
-3. In phpMyAdmin, import database/studycircle.sql
-4. Copy config/db.example.php to config/db.php
-5. Open http://localhost/studycircle
+## How to Run NSBM StudyCircle Locally
+
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Download the project from GitHub (Code → Download ZIP).
+4. Extract the ZIP file.
+5. Copy the `studycircle` folder into `C:\xampp\htdocs\`.
+6. Open `http://localhost/phpmyadmin`.
+7. Import `database/01_users.sql`.
+8. Open `http://localhost/studycircle`.
+
+Now you can register and log in to the NSBM StudyCircle website locally.
 
 ## Team
    |Student ID|      Member       |    Role     |       Module         |

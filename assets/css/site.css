@@ -32,10 +32,15 @@ a{color:var(--blue);text-decoration:none}
 .hero .btns{display:flex;gap:14px;flex-wrap:wrap}
 .hero .btns .pill{padding:14px 26px}
 .pill.out{border-color:var(--navy);color:var(--navy);background:#fff}.pill.out:hover{background:#f1f6fc}
+
 .hero-img{position:relative;align-self:stretch;min-height:420px}
-.hero-img .photo{position:absolute;inset:0;background:url('../img/building.jpg') center/cover no-repeat;border-top-left-radius:55% 60%;border-bottom-left-radius:8% 12%}
+
+.hero-img .photo{position:absolute;inset:0;background:url('../img/building2.jpeg') center/cover no-repeat;border-top-left-radius:55% 60%;border-bottom-left-radius:8% 12%}
+
 .hero-img::before{content:"";position:absolute;inset:0;border-top-left-radius:55% 60%;border-left:10px solid var(--green);z-index:1;pointer-events:none;mask:linear-gradient(120deg,#000 25%,transparent 55%);-webkit-mask:linear-gradient(120deg,#000 25%,transparent 55%)}
+
 .dots{position:absolute;width:120px;height:90px;background:radial-gradient(var(--navy) 2.2px,transparent 2.6px) 0 0/20px 20px;opacity:.85;z-index:3}
+
 .dots.a{right:4%;top:8%}.dots.b{left:-70px;bottom:14%;background-image:radial-gradient(var(--blue) 2.2px,transparent 2.6px)}
 
 /* ---- feature cards ---- */

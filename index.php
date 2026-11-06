@@ -37,7 +37,7 @@ $dash = ($_SESSION['role'] ?? '') === 'admin' ? '/admin/index.php' : '/student/d
     <p class="lead">Your learning journey, our priority. Connect, learn and grow together with NSBM StudyCircle.</p>
     <div class="btns">
       <a class="pill fill" href="<?= BASE_URL ?>/auth/register.php"><?= icon('rocket') ?> Get Started <?= icon('arrow') ?></a>
-      <a class="pill out" href="#about"><?= icon('play') ?> Watch Video</a>
+      <a class="pill out" href="https://www.youtube.com" target="_blank"><?= icon('play') ?> Watch Video</a>
     </div>
   </div>
   <div class="hero-img"><div class="photo"></div><span class="dots a"></span><span class="dots b"></span></div>
@@ -46,12 +46,16 @@ $dash = ($_SESSION['role'] ?? '') === 'admin' ? '/admin/index.php' : '/student/d
 <section class="cards" id="features">
   <a class="card-f" href="<?= BASE_URL ?>/auth/login.php"><div class="ico"><?= icon('cap') ?></div>
     <div><b>Student Access</b><small>Login and manage your student activities</small><i></i></div></a>
+
   <a class="card-f" href="<?= BASE_URL ?>/student/materials.php"><div class="ico"><?= icon('book') ?></div>
     <div><b>Study Resources</b><small>Access valuable study materials</small><i></i></div></a>
+
   <a class="card-f" href="<?= BASE_URL ?>/student/groups.php"><div class="ico"><?= icon('users') ?></div>
     <div><b>Community</b><small>Be a part of NSBM community</small><i></i></div></a>
+
   <a class="card-f" href="<?= BASE_URL ?>/student/sessions.php"><div class="ico"><?= icon('trophy') ?></div>
     <div><b>Build Your Career</b><small>Take the next step towards a brighter future</small><i></i></div></a>
+
 </section>
 
 <section class="sec alt" id="about">

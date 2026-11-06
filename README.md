@@ -29,8 +29,8 @@ Now you can register and log in to the NSBM StudyCircle website locally.
    |----------|-------------------|-------------|----------------------|
  1.|  42163   | D.T.N Mathasinghe | Developer   | Auth and Users       |
  2.|  42092   | W.H.M.D.Silva     | Developer   | Notes                 |
- 3.|  42102   | E.H.H.D.Silva     | Developer   | Notes                |
- 4.|  42110   | K.P.S.Sulochana   | Developer   | Forum                |
+ 3.|          |                   | Developer   | Notes                |
+ 4.|          |                   | Developer   | Forum                |
  5.|          |      (Name)       | Developer   | Ratings and Comments |
  6.|          |      (Name)       | Developer   | Admin and Reports    |
  7.|          |      (Name)       | Developer   | UI/UX and Hosting    |

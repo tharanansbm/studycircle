@@ -20,7 +20,7 @@
 5. Copy the `studycircle` folder into `C:\xampp\htdocs\`.
 6. Open `http://localhost/phpmyadmin`.
 7. Import `database/01_users.sql`.
-8. Open `http://localhost/studycircle`.
+8. 5. Open http://localhost/studycircle
 
 Now you can register and log in to the NSBM StudyCircle website locally.
 

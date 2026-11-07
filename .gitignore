@@ -1,6 +1,8 @@
+# Local database passwords: never commit
 config/db.php
+# Uploaded files stay out of Git (the folder itself is kept)
 uploads/*
 !uploads/.gitkeep
+!uploads/.htaccess
 .DS_Store
 Thumbs.db
-.vscode/

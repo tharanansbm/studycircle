@@ -10,7 +10,10 @@ function nav_items($role) {
     if ($role === 'admin') return [
         'dashboard' => ['🏠','Admin Dashboard','/admin/index.php'],
         'users'     => ['👤','Users','/admin/users.php'],
+        'subjects'  => ['🏷️','Subjects','/admin/subjects.php'],
         'materials' => ['📄','Materials','/admin/materials.php'],
+        'comments'  => ['⭐','Comments','/admin/comments.php'],
+        'forum'     => ['💬','Forum','/admin/forum.php'],
         'groups'    => ['👥','Groups','/admin/groups.php'],
         'sessions'  => ['📅','Sessions','/admin/sessions.php'],
         'reports'   => ['📊','Reports','/admin/reports.php'],

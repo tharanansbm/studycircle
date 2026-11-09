@@ -1,0 +1,34 @@
+/* Member 7: UI/UX polish for all logged-in pages (loaded after app.css) */
+:root{--line:#d5e0ee;--muted:#5a6b82}
+.side{overflow-y:auto}
+.content{max-width:1320px}
+/* search box in the top bar (now a real form) */
+.bar .search{display:flex;align-items:center;gap:8px;padding:0 14px}
+.bar .search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 0;font:inherit;outline:0}
+.bar .search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,95,208,.12);background:#fff}
+.bell{position:relative;text-decoration:none}
+.bell .dot{position:absolute;top:-7px;right:-9px;background:#e23b3b;color:#fff;font-size:.65rem;border-radius:10px;padding:1px 6px;font-weight:700}
+/* forms */
+input:focus,select:focus,textarea:focus{border-color:var(--blue)!important;outline:0;box-shadow:0 0 0 3px rgba(26,95,208,.13)}
+.plain textarea,.box textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;resize:vertical}
+/* buttons */
+.btn{transition:filter .15s,transform .05s;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(1px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid rgba(26,95,208,.35);outline-offset:2px}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+/* messages */
+.ok,.err{border-radius:10px;padding:11px 15px;margin-bottom:14px}
+.ok{background:#e6f6e7;color:#176b1c;border:1px solid #bfe3c3}.err{background:#fde8e8;color:#a11;border:1px solid #f3c2c2}
+/* tables */
+table{border-collapse:collapse;width:100%}
+table th{text-align:left;font-size:.82rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);background:#f4f8fd;padding:10px 12px}
+table td{padding:11px 12px;border-bottom:1px solid #edf2f9;vertical-align:top}
+table tr:hover td{background:#fafcff}
+/* small screens */
+@media(max-width:900px){
+  .bar{padding:10px 14px;gap:10px}.bar .user div:last-child{display:none}
+  .content{padding:18px 14px}
+  table{min-width:560px}
+}
+@media(max-width:560px){h1{font-size:1.45rem}.box{padding:16px}}
+@media print{.side,.bar,.menu-btn{display:none!important}.content{padding:0}}

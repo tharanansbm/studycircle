@@ -1,0 +1,13 @@
+# Root .htaccess (Member 7). Works on XAMPP and most Apache hosts.
+# If the site shows "500 Internal Server Error" after you upload it, delete the "Options" line below.
+Options -Indexes
+
+# Never serve these files to browsers.
+<FilesMatch "(\.sql|\.md|\.gitignore|db\.sample\.php)$">
+  Require all denied
+</FilesMatch>
+
+# Friendly error pages. Edit the path to match BASE_URL in config/db.php:
+#   local XAMPP : /studycircle/errors/404.php      hosting root : /errors/404.php
+# ErrorDocument 404 /studycircle/errors/404.php
+# ErrorDocument 403 /studycircle/errors/403.php

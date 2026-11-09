@@ -1,5 +1,5 @@
 <?php
-// Shared page layout. Usage in any page:
+// Shared page layout (UI/UX polish by Member 7). Usage in any page:
 //   require_once __DIR__ . '/../includes/layout.php';
 //   page_start('Study Materials', 'student', 'materials');   // role: student | admin
 //   ... your HTML ...
@@ -10,7 +10,10 @@ function nav_items($role) {
     if ($role === 'admin') return [
         'dashboard' => ['🏠','Admin Dashboard','/admin/index.php'],
         'users'     => ['👤','Users','/admin/users.php'],
+        'subjects'  => ['🏷️','Subjects','/admin/subjects.php'],
         'materials' => ['📄','Materials','/admin/materials.php'],
+        'comments'  => ['⭐','Comments','/admin/comments.php'],
+        'forum'     => ['💬','Forum','/admin/forum.php'],
         'groups'    => ['👥','Groups','/admin/groups.php'],
         'sessions'  => ['📅','Sessions','/admin/sessions.php'],
         'reports'   => ['📊','Reports','/admin/reports.php'],
@@ -27,6 +30,13 @@ function nav_items($role) {
     ];
 }
 
+// Number of materials waiting for approval (0 if the table is not there yet).
+function pending_count() {
+    global $pdo;
+    try { return (int)$pdo->query("SELECT COUNT(*) FROM materials WHERE status='pending'")->fetchColumn(); }
+    catch (Throwable $e) { return 0; }
+}
+
 function page_start($title, $role = 'student', $active = '') {
     $name = $_SESSION['full_name'] ?? 'User';
     $initials = strtoupper(mb_substr($name, 0, 1));
@@ -34,7 +44,9 @@ function page_start($title, $role = 'student', $active = '') {
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title><?= h($title) ?> | NSBM StudyCircle</title>
-<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/app.css"></head>
+<link rel="icon" href="<?= BASE_URL ?>/assets/img/logo.png">
+<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/app.css">
+<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/polish.css"></head>
 <body><div class="app">
 <aside class="side" id="side">
   <img src="<?= BASE_URL ?>/assets/img/logo.png" alt="NSBM StudyCircle">
@@ -46,8 +58,12 @@ function page_start($title, $role = 'student', $active = '') {
 <div class="main">
   <div class="bar">
     <button class="menu-btn" onclick="toggleSide()">☰</button>
-    <div class="search">🔍 Search…</div><div class="grow"></div>
-    <span class="bell">🔔</span>
+    <form class="search" method="get" action="<?= BASE_URL . ($role === 'admin' ? '/admin/materials.php' : '/student/materials.php') ?>">
+      <span>🔍</span><input name="q" value="<?= h($_GET['q'] ?? '') ?>" placeholder="<?= $role === 'admin' ? 'Search materials…' : 'Search study materials…' ?>" aria-label="Search"></form>
+    <div class="grow"></div>
+    <?php if ($role === 'admin'): $pend = pending_count(); ?>
+      <a class="bell" href="<?= BASE_URL ?>/admin/materials.php?status=pending" title="Pending approvals">🔔<?php if ($pend > 0): ?><b class="dot"><?= $pend > 99 ? '99+' : $pend ?></b><?php endif; ?></a>
+    <?php endif; ?>
     <div class="user"><div class="avatar"><?= h($initials) ?></div>
       <div><b><?= h($name) ?></b><small><?= h(ucfirst($_SESSION['role'] ?? 'student')) ?></small></div></div>
   </div>

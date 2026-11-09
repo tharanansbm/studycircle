@@ -1,0 +1,5 @@
+# Uploaded files must never be executed as scripts. Download them through download.php.
+Options -Indexes
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar|cgi|pl|py)$">
+  Require all denied
+</FilesMatch>

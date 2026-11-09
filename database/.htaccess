@@ -1,0 +1,2 @@
+# No browser access to this folder. PHP can still include its files.
+Require all denied

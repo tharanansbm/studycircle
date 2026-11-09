@@ -1,0 +1,22 @@
+/* Member 3: browse / detail / approve pages */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.filters input,.filters select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.filters input[name=q]{flex:1;min-width:200px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.mcard{background:#fff;border-radius:14px;padding:18px;box-shadow:0 4px 18px rgba(1,43,89,.08);display:flex;flex-direction:column;gap:8px}
+.mcard h3{margin:0;font-size:1.05rem}.mcard h3 a{color:var(--navy);text-decoration:none}.mcard h3 a:hover{color:var(--blue)}
+.mcard p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.82rem;color:var(--muted);align-items:center}
+.star{color:#f5a623;font-weight:600}
+.mcard .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:6px}
+.pager{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+.pager a,.pager span{padding:7px 13px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--navy);background:#fff;font-size:.9rem}
+.pager span.cur{background:var(--navy);color:#fff;border-color:var(--navy)}
+.detail dl{display:grid;grid-template-columns:140px 1fr;gap:8px 14px;margin:14px 0}
+.detail dt{color:var(--muted)}.detail dd{margin:0;font-weight:600}
+.st{display:inline-block;padding:3px 10px;border-radius:12px;font-size:.78rem;font-weight:600;text-transform:capitalize}
+.st-pending{background:#fff4d6;color:#8a6100}.st-approved{background:#e6f6e7;color:#176b1c}.st-rejected{background:#fde8e8;color:#a11}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs a{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--navy);font-weight:600;font-size:.9rem}
+.tabs a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.reject-form{display:inline-flex;gap:6px;margin-top:6px}.reject-form input{padding:7px 9px;border:1px solid var(--line);border-radius:8px;width:150px}

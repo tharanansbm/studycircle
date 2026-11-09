@@ -1,0 +1,20 @@
+/* Member 5: ratings and comments */
+.fb .box textarea,.fb textarea{width:100%;min-height:90px;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin:4px 0 10px;resize:vertical}
+.fb-sum{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.fb-avg{font-size:2.4rem;font-weight:700;color:var(--navy);line-height:1}
+.fb-stars{color:#f5a623;font-size:1.3rem;letter-spacing:2px}.fb-stars .off{color:#d3dce9}
+.fb-count{color:var(--muted);font-size:.9rem}
+.rate{display:inline-flex;flex-direction:row-reverse;gap:2px}
+.rate input{display:none}
+.rate label{font-size:2rem;color:#cbd5e1;cursor:pointer;line-height:1;transition:color .1s}
+.rate input:checked ~ label,.rate label:hover,.rate label:hover ~ label{color:#f5a623}
+.cmt{border-bottom:1px solid #e8eef6;padding:12px 0}.cmt:last-child{border-bottom:0}
+.cmt .who{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:5px}
+.cmt .who b{color:var(--navy)}
+.cmt .txt{line-height:1.6}
+.cmt .acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.cmt .acts form{display:inline}
+.dist{display:grid;grid-template-columns:34px 1fr 34px;gap:6px 10px;align-items:center;font-size:.85rem;max-width:360px}
+.dist .bar{height:9px;border-radius:6px;background:#e7eef8;overflow:hidden}.dist .bar i{display:block;height:100%;background:#f5a623}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs a{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--navy);font-weight:600;font-size:.9rem}
+.tabs a.on{background:var(--navy);color:#fff;border-color:var(--navy)}

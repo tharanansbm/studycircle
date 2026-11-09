@@ -1,0 +1,27 @@
+/* Member 4: discussion forum */
+.box textarea{width:100%;min-height:110px;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin:4px 0 10px;resize:vertical}
+.qlist .q{display:flex;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #e8eef6}
+.qlist .q:last-child{border-bottom:0}
+.qcount{min-width:64px;text-align:center;border:1px solid var(--line);border-radius:10px;padding:6px 0;background:#f8fbff}
+.qcount b{display:block;font-size:1.2rem}.qcount small{color:var(--muted)}
+.qcount.solved{background:#e6f6e7;border-color:#b9e2bd;color:#176b1c}
+.qmain{flex:1;min-width:0}.qmain a.title{font-weight:700;color:var(--navy);text-decoration:none;font-size:1.02rem}
+.qmain a.title:hover{color:var(--blue)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.82rem;color:var(--muted);margin-top:4px;align-items:center}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.filters input,.filters select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.filters input[name=q]{flex:1;min-width:200px}
+.answer{border:1px solid #e8eef6;border-radius:12px;padding:14px 16px;margin-bottom:12px;background:#fff}
+.answer.accepted{border-color:#7ccf84;background:#f4fbf4}
+.answer .who{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:8px}
+.answer .body{line-height:1.6}
+.badge-ok{background:#e6f6e7;color:#176b1c;padding:2px 10px;border-radius:12px;font-size:.78rem;font-weight:600}
+.badge-hide{background:#fde8e8;color:#a11;padding:2px 10px;border-radius:12px;font-size:.78rem;font-weight:600}
+.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.actions form{display:inline}
+.pager{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+.pager a,.pager span{padding:7px 13px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--navy);background:#fff;font-size:.9rem}
+.pager span.cur{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs a{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--navy);font-weight:600;font-size:.9rem}
+.tabs a.on{background:var(--navy);color:#fff;border-color:var(--navy)}

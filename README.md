@@ -34,4 +34,4 @@ Now you can register and log in to the NSBM StudyCircle website locally.
  4.|  42110   | K.P.S.Sulochana   | Developer   | Forum                |           |
  5.|  41504   | W.G.S.G.Sandesh   | Developer   | Ratings and Comments |           |
  6.|          |      (Name)       | Developer   | Admin and Reports    |           |
- 7.|          |      (Name)       | Developer   | UI/UX and Hosting    |           |
+ 7.|  42345   |H.T.D.Hapugasthenna| Developer   | UI/UX and Hosting    |           |

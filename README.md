@@ -88,7 +88,7 @@ If you need extra pages (for example `student/material_view.php`), create them n
 2. Start **Apache** and **MySQL** in XAMPP.
 3. phpMyAdmin: import `database/01_users.sql`, then select the `studycircle` database and import `database/02_core_tables.sql`.
 4. Copy `config/db.sample.php` to `config/db.php` (if it is missing) and check the values.
-5. Open `http://localhost/studycircle/`.
+5. Open [`http://localhost/studycircle/`.](http://nsbm-studycircle.infinityfreeapp.com/)
 
 To make yourself an admin after registering:
 
